@@ -1,0 +1,26 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore notebooks checkpoints
+.ipynb_checkpoints/
+
+# Ignore big model files
+*.bin
+*.pt
+*.h5
+*.ckpt
+*.onnx
+*.tflite
+*.gguf
+*.pth
+*.zip
+*.tar
+*.tar.gz
+
+# Ignore downloaded datasets
+data/
+datasets/
+models/
+git branch -M main
+git push -u origin main
